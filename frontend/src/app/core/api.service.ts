@@ -12,7 +12,7 @@ import {
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-  private readonly baseUrl = 'https://customer-relationship-and-sales-lead-management-production.up.railway.app/api';
+  private readonly baseUrl = 'https://northstar-crm-production-f8fd503e.up.railway.app/api';
   private pendingRequests = 0;
 
   readonly loading = signal(false);
