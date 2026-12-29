@@ -20,7 +20,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/contacts")
-@CrossOrigin(origins = {"http://localhost:4200", "https://customer-relationship-and-sales-lea-dun.vercel.app"})
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://customer-relationship-and-sales-lea-dun.vercel.app",
+    "https://northstar-crm-cyan.vercel.app"
+})
 public class ContactController {
 
     private final ContactService service;
